@@ -13,10 +13,17 @@ A proper next iteration on DES that's lower, flatter profile like CS, but as scu
 	Max height ~6.5mm
 	Dish minima ~3.2mm
 
+Choc v1 variants:
+
+	Choc Spaced
+	Choc Stem
+	Spacer to prevent switch body collisions (cf https://github.com/braindefender/KLP-Lame-Keycaps/issues/21)
+	Vertical variants for convex > 1u
+
 ## ipsum lorem
 ipsum lorem
 ![Side View](./Photo/2.jpg)
 
 ## To Dos
-- Choc stem variants
+- ~Choc stem variants~
 - Modifier sizes for R2-4
